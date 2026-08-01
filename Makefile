@@ -7,7 +7,9 @@ inputBuffer.o: ./src/inputBuffer.cpp
 	g++ -Wall -I./include -c -o inputBuffer.o ./src/inputBuffer.cpp
 command.o: ./src/command.cpp
 	g++ -Wall -I./include -c -o command.o ./src/command.cpp
-Chronicle: inputBuffer.o console.o command.o main.o
-	g++ inputBuffer.o console.o command.o main.o -o Chronicle
+world_state.o: ./src/world_state.cpp
+	g++ -Wall -I./include -c -o world_state.o ./src/world_state.cpp
+Chronicle: world_state.o inputBuffer.o console.o command.o main.o
+	g++ inputBuffer.o console.o world_state.o command.o main.o -o Chronicle
 clean:
 	rm -f *.o Chronicle

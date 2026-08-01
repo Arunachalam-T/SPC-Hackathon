@@ -2,21 +2,16 @@
 #include <string>
 #include <vector>
 #include <sstream>
-using namespace std;
+#include "../include/world_state.hpp"
 
-// Represents one player in the world
-struct Player {
-    int    id;
-    string name;
-    string email;
-};
+
 
 class command
 {
     public:
-        // Array of player objects (world state lives here)
-        vector<Player> players;
-
-        // Splits input and dispatches to SPAWN / LIST
-        void parser(string w);
+            world_state ws;
+            int id;
+            string name;
+            string email;
+            int parser(string w);
 };

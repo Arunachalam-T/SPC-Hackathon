@@ -25,7 +25,18 @@ void console::input()
         }
         else
         {
-            cmd.parser(in);
+            int val=cmd.parser(in);
+            
+            Player p;
+            if(val==4)
+            {p.id=cmd.id;
+            p.name=cmd.name;
+            p.email=cmd.email;
+            ws.players.push_back(p);}
+            if(val==1)
+                ws.list_player();
+            if(val==2)
+                ws.unknown_cmd();
 
         }
     
