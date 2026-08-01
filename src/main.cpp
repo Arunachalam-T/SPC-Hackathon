@@ -1,4 +1,4 @@
-#include "/home/24pd40/Chronicle/include/console.hpp"
+#include "../include/console.hpp"
 
 int main()
 {

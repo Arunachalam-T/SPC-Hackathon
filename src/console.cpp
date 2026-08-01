@@ -1,4 +1,4 @@
-#include </home/24pd40/Chronicle/include/console.hpp>
+#include "../include/console.hpp"
 using namespace std;
 void console::input()
 {
@@ -25,7 +25,7 @@ void console::input()
         }
         else
         {
-            cout<<"[World command queued: "<<in<<" ]\n";
+            cmd.parser(in);
 
         }
     

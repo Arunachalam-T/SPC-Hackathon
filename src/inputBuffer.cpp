@@ -1,4 +1,4 @@
-#include</home/24pd40/Chronicle/include/inputBuffer.hpp>
+#include "../include/inputBuffer.hpp"
 
 void inputBuffer::trim_and_count(const string& line)
 {
